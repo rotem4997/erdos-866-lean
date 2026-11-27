@@ -27,6 +27,15 @@ known for k ≤ 6 and open for larger k.
 - **Lower bound**: every sum b_i + b_j would have to be 2 or odd. Three odd sums are impossible
   by parity, and a sum of 2 is impossible because the b_i are distinct and positive.
 
+## Prior work
+
+Wouter van Doorn had already formalized this result, for N ≥ 4, as `h3` in his Lean file for
+Erdős Problem 866 ([pinned copy](https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos866b.lean#L633)),
+together with several new bounds. This repository is an independent, shorter proof that follows
+the original 1975 argument.
+
+## Lean
+
 The main theorem is `Erdos866.erdos_866_three` in [`Erdos866Lean/Three.lean`](Erdos866Lean/Three.lean).
 It depends only on the standard axioms `propext`, `Classical.choice` and `Quot.sound`.
 
